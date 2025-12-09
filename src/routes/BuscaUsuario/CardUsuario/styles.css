@@ -1,0 +1,17 @@
+.card-profile{
+    display: flex;    
+    height: 100px;
+}
+
+.profile-image{
+    width: 100px;
+    height: 100%;
+    margin-right: 16px;
+    border-radius: 8px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

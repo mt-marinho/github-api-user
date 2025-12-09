@@ -1,0 +1,18 @@
+.btn-encontrar{
+    all: unset;
+    background-color: #21b13d;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 7px;
+    color: aliceblue;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.btn-encontrar:hover{
+    background-color: #13c436;
+}
+
+.link-button{
+    text-decoration:none;
+}

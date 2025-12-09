@@ -1,0 +1,18 @@
+
+.main-container{
+    width: 100%;
+    max-width: 1000px;
+    display: block;
+    margin-top: 32px;
+    margin-bottom: 32px;    
+}
+
+.input-usuario{
+    all: unset;
+    width: 250px;
+    padding: 8px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    margin-top: 24px;
+    background-color: #fff;
+}

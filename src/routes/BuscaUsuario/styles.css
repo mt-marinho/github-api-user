@@ -1,0 +1,9 @@
+.container-busca{
+    display: flex;
+    justify-content: center;
+}
+
+.main-content{
+    width: 100%;
+    max-width: 1000px;
+}

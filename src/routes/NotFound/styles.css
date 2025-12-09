@@ -1,0 +1,6 @@
+.not-found{
+    display: flex;
+    justify-content: center;
+    padding: 32px;
+    color:red;
+}

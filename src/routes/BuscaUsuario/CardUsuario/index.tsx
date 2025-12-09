@@ -1,4 +1,3 @@
-import "./styles.css";
 import * as BuscaUusrioService from "../../../services/BuscaUsuarioService";
 import type { userInfos } from "../../../models/user";
 import { useEffect, useState } from "react";
